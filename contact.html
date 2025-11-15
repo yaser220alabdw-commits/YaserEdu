@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="tr" dir="ltr">
+<head>
+  <title>İletişim — YaserEdu</title>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="topbar">
+    <div class="container">
+      <span>YaserEdu — Programlama Kursu</span>
+      <span>course@example.com</span>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-grid">
+      <a class="brand" href="index.html">
+        <span class="brand-icon">◈</span><span class="brand-name">YaserEdu</span>
+      </a>
+      <input id="nav-toggle" type="checkbox" class="nav-toggle">
+      <label for="nav-toggle" class="burger" aria-label="Menü">
+        <span></span><span></span><span></span>
+      </label>
+      <nav class="nav">
+        <a href="index.html">Anasayfa</a>
+        <a href="curriculum.html">Müfredat</a>
+        <a href="lessons.html">Dersler</a>
+        <a href="faq.html">SSS</a>
+        <a class="btn" href="contact.html">İletişim</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="container grid-2">
+      <div>
+        <h2>Bizimle İletişime Geç</h2>
+        <p>
+          Programlama eğitimleri hakkında soruların, eklemek istediğin konular veya
+          iş birliği tekliflerin varsa formu doldurabilirsin.
+        </p>
+        <ul class="contact-list">
+          <li>E-posta: course@example.com</li>
+          <li>Telefon: +90 555 000 0000</li>
+          <li>Adres: İstanbul, Türkiye</li>
+        </ul>
+      </div>
+
+      <form class="contact-form" method="post" action="mailto:course@example.com">
+        <label>Adınız
+          <input type="text" name="name" required>
+        </label>
+        <label>E-postanız
+          <input type="email" name="email" required>
+        </label>
+        <label>Mesajınız
+          <textarea name="message" rows="6" required></textarea>
+        </label>
+        <button class="btn" type="submit">Gönder</button>
+      </form>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="brand small">
+          <span class="brand-icon">◈</span><span class="brand-name">YaserEdu</span>
+        </div>
+        <p class="muted">Soruların ve geri bildirimlerin, YaserEdu içeriğini geliştirmemize yardımcı olur.</p>
+      </div>
+      <nav class="footer-nav">
+        <a href="curriculum.html">Müfredat</a>
+        <a href="lessons.html">Dersler</a>
+        <a href="faq.html">SSS</a>
+        <a href="contact.html">İletişim</a>
+      </nav>
+      <p class="copy">© 2025 YaserEdu</p>
+    </div>
+  </footer>
+</body>
+</html>
